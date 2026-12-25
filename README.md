@@ -23,9 +23,9 @@ Java 课程学习过程中的练习代码，按练习目录归档（JDK 8+）。
 ## 编译运行
 
 ```bash
-# 单文件练习
-javac java26330/J26330.java
-java -cp java26330 J26330
+# 单文件练习（示例）
+javac javaa26529/J26529.java
+java -cp javaa26529 J26529
 ```
 
 - 含文件 IO 的练习（如 `java26061/J26061.java`、`java26608/J26608.java`）请在仓库根目录下运行
